@@ -12,7 +12,6 @@ Pulls ML/AI job postings from JSearch (RapidAPI) for a given company, scans the 
 
 ```bash
 pip install -r requirements.txt
-playwright install chromium
 cp .env.example .env
 ```
 
@@ -56,12 +55,11 @@ Add these custom fields to the Account object:
 
 ## API (app.py)
 
-- `POST /enrich` — scrapes a company website and returns a sales briefing
 - `POST /check-hiring` — ML/AI signal pipeline
 - `POST /check-hiring-mntn` — CTV/marketing signal pipeline
 
-Both hiring endpoints take `{"company_name": "...", "account_id": "..."}`.
+Both endpoints take `{"company_name": "...", "account_id": "..."}`.
 
 ## Stack
 
-Python 3.11, Flask, Claude claude-opus-4-5, JSearch via RapidAPI, simple-salesforce, slack-sdk, httpx/BeautifulSoup/Playwright
+Python 3.11, Flask, Claude claude-opus-4-5, JSearch via RapidAPI, simple-salesforce, slack-sdk
