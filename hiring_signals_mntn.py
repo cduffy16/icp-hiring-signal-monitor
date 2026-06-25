@@ -1,8 +1,8 @@
 import json
 import logging
 import re
-from anthropic import Anthropic
-from dotenv import load_dotenv
+from anthropic import Anthropic # type: ignore
+from dotenv import load_dotenv # type: ignore
 from utils import (
     jsearch_get,
     post_signal_to_slack,
